@@ -12,7 +12,7 @@
 	"name" : "timostamm/url-builder",
 	"type" : "library",
 	"description" : "An URL object to parse, manipulate or create URLs with a fluent interface",
-	"license" : "AGPL-3.0",
+	"license" : "MIT",
 	"require" : {
 		"php": "^8.0",
 		"timostamm/pathinfo": "^2.0.0"
